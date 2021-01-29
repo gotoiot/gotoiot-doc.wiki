@@ -14,9 +14,11 @@ Para realizar comentarios, fomentar la participación y apoyarnos entre los miem
 
 ## Links útiles
 
-* Web de Hello IoT
-* Github de Hello IoT
-* Wiki de Hello IoT
+* [Web de Hello IoT](https://www.helloiot.net/)
+* [Github de Hello IoT](https://github.com/hello-iot)
+* [Wiki de Hello IoT](https://github.com/hello-iot/documentation/wiki)
+* [Twitter de Hello IoT](https://twitter.com/Hello__IoT)
+* [Foro de Hello IoT](https://groups.google.com/g/helloiot)
 
 ## Recomendaciones generales
 
