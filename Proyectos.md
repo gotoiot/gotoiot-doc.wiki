@@ -14,34 +14,26 @@ Los proyectos dentro de [Hello IoT](https://github.com/hello-iot) pueden ser de 
 
 En esta sección se encuentran todos los proyectos disponibles de Hello IoT, que generalmente mantiene una correlación con la [sección proyectos](https://www.helloiot.net/pages/projects) de nuestra web. En los casos donde es posible se los cataloga según una categoría, y en caso contrario como otros.
 
-### MQTT
-
-MQTT es un protocolo ampliamente utilizado en el mundo de IoT. Para leer material al respecto consultar nuestra [sección artículos](https://www.helloiot.net/pages/articles). Los proyectos disponibles sobre el tema son:
+### Aplicaciones IoT
 
 * [Application MQTT](https://github.com/hello-iot/application-mqtt): Aplicacion integral IoT sobre MQTT que se compone de un broker, un cliente web y un cliente embebido, y utiliza Docker Compose.
+* [Application BLE](https://github.com/hello-iot): Aplicacion integral IoT sobre BLE (**Próximamente disponible**).
+* [Application WoT](https://github.com/hello-iot): Aplicacion integral IoT sobre WoT (**Próximamente disponible**).
+
+### Proyectos Web
+
 * [Web MQTT Client](https://github.com/hello-iot/web-mqtt-client): Single Page Application de cliente web MQTT.
+* [Web BLE Terminal](https://github.com/hello-iot): Single Page Application de terminal web BLE (**Próximamente disponible**).
+* [Web WoT Terminal](https://github.com/hello-iot): Single Page Application de terminal web WoT (**Próximamente disponible**).
+
+### Proyectos Embebidos
+
 * [Embedded MQTT Client](https://github.com/hello-iot/embedded-mqtt-cliente): Firmware basado en Arduino para comunicación con un broker remoto utilizando PlatformIO.
+* [Embedded BLE Broadcaster](https://github.com/hello-iot): Firmware de envío de tramas BLE (**Próximamente disponible**).
+* [Embedded WoT Server](https://github.com/hello-iot): Firmware de servidor WoT basado en Arduino (**Próximamente disponible**).
 
-### Bluetooth Low Energy
+### Servicios
 
-> Este material estará próximamente disponible.
-
-BLE es un protocolo ampliamente utilizado en el mundo de IoT. Para leer material al respecto consultar nuestra [sección artículos](https://www.helloiot.net/pages/articles). Los proyectos disponibles sobre el tema son:
-
-* [Application BLE](https://github.com/hello-iot): Aplicacion integral IoT sobre BLE.
-* [Service BLE Beacons](https://github.com/hello-iot): Servicio que se encarga de leer las tramas de diferentes tipos de beacons y las reporta mediante HTTP. Soporta diversas configuraciones.
-* [Web BLE Terminal](https://github.com/hello-iot): Single Page Application de terminal web BLE.
-* [Embedded BLE Broadcaster](https://github.com/hello-iot): Firmware de envío de tramas BLE.
-
-
-### Web of Things
-
-> Este material estará próximamente disponible.
-
-Web of Things (WoT) es un protocolo que adopta las herramientas que le dieron éxito a la World Wide Web y lo traslada al mundo de IoT. Para leer material al respecto consultar nuestra [sección artículos](https://www.helloiot.net/pages/articles). Los proyectos disponibles sobre el tema son:
-
-* [Application WoT](https://github.com/hello-iot): Aplicacion integral IoT sobre WoT.
-* [Web WoT Terminal](https://github.com/hello-iot): Single Page Application de terminal web WoT.
-* [Embedded WoT Server](https://github.com/hello-iot): Firmware de servidor WoT basado en Arduino.
+* [Service BLE Beacons](https://github.com/hello-iot): Servicio que se encarga de leer las tramas de diferentes tipos de beacons y las reporta mediante HTTP. Soporta diversas configuraciones (**Próximamente disponible**).
 
 
