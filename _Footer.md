@@ -1,1 +1,1 @@
-*Licence CC BY-SA 2021* - **Hello IoT** - ([Website](https://www.helloiot.net) | [Github](https://www.github.com/hello-iot) | [Twitter](https://www.twitter.com/hello__iot) | [Forum](https://groups.google.com/g/helloiot))
+*Licence CC BY-SA 2021* - **Goto IoT** - ([Website](https://www.gotoiot.com) | [Github](https://www.github.com/gotoiot) | [Twitter](https://www.twitter.com/gotoiot) | [Forum](https://groups.google.com/g/gotoiot))
