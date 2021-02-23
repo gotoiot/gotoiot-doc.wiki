@@ -20,7 +20,7 @@ Para realizar comentarios, fomentar la participación y apoyarnos entre los miem
 * [Twitter de Goto IoT](https://twitter.com/gotoiot)
 * [Foro de Goto IoT](https://groups.google.com/g/gotoiot)
 
-## Recomendaciones generales
+## Información contextual
 
 El desarrollo de IoT requiere que se tengan múltiples configuraciones para poder programar distintos Things y dispositivos, así como también diversas herramientas instaladas en el sistema de desarrollo tales como servidores web, compiladores, bases de datos y muchos otros servicios.
 
