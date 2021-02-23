@@ -1,7 +1,7 @@
 * [[Home]]
   * [[Acerca de|Home#acerca-de]]
   * [[Links útiles|Home#links-útiles]]
-  * [[Información contextual|Home#informacion-contextual]]
+  * [[Información contextual|Home#información-contextual]]
 * [[Proyectos]]
   * [[Clasificación|Proyectos#clasificación]]
   * [[Proyectos disponibles|Proyectos#proyectos-disponibles]]
