@@ -1,4 +1,4 @@
-## Información contextual
+## Contexto
 
 El desarrollo de IoT requiere que se tengan múltiples configuraciones para poder programar distintos Things y dispositivos, así como también diversas herramientas instaladas en el sistema de desarrollo tales como servidores web, compiladores, bases de datos y muchos otros servicios.
 
