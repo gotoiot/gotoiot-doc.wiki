@@ -14,7 +14,7 @@ Para realizar comentarios, fomentar la participación y apoyarnos entre los miem
 
 ## Información contextual
 
-Estos son los links y detalles del proyecto:
+Estos son los links y descripciones de Goto IoT que pueden resultar de utilidad:
 
 * **[Web de Goto IoT](https://www.gotoiot.com/)**: Donde se van a publicar los artículos y proyectos. 
 * **[Github de Goto IoT](https://github.com/gotoiot)**: Donde se van a hostear todos los proyectos para que se puedan descargar y utilizar. 
