@@ -10,7 +10,7 @@
     * [[Proyectos Embebidos|Proyectos#proyectos-embebidos]]
     * [[Servicios|Proyectos#servicios]]
 * [[Herramientas]]
-  * [[Contexto|Herramientas#contexto]]
+  * [[Información contextual|Herramientas#información-contextual]]
   * [[Instalación|Herramientas#instalacion]]
 * [[Software]]
   * [[Templates de archivos|Software#templates-de-archivos]]
