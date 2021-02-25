@@ -11,7 +11,7 @@
     * [[Servicios|Proyectos#servicios]]
 * [[Herramientas]]
   * [[Información contextual|Herramientas#información-contextual]]
-  * [[Instalación|Herramientas#instalacion]]
+  * [[Instalación|Herramientas#instalación]]
 * [[Software]]
   * [[Templates de archivos|Software#templates-de-archivos]]
   * [[Guías de estilo|Software#guías-de-estilo]]
