@@ -12,26 +12,17 @@ El material estará siempre disponible, será de libre acceso y sin solicitud de
 
 Para realizar comentarios, fomentar la participación y apoyarnos entre los miembros de la comunidad, creamos un foro de libre acceso y participación. **No se envía spam.**
 
-## Links útiles
-
-* [Web de Goto IoT](https://www.gotoiot.com/)
-* [Github de Goto IoT](https://github.com/gotoiot)
-* [Wiki de Goto IoT](https://github.com/gotoiot/documentation/wiki)
-* [Twitter de Goto IoT](https://twitter.com/gotoiot)
-* [Foro de Goto IoT](https://groups.google.com/g/gotoiot)
-
 ## Información contextual
 
-El desarrollo de IoT requiere que se tengan múltiples configuraciones para poder programar distintos Things y dispositivos, así como también diversas herramientas instaladas en el sistema de desarrollo tales como servidores web, compiladores, bases de datos y muchos otros servicios.
+Estos son los links y detalles del proyecto:
 
-En un ambiente de tales circunstancias se debe lograr que la instalación de herramientas y dependencias resulte fácil de realizar sin que se deba caer en guías de instalación y configuración por cada herramienta necesaria. Por ese motivo recomendamos fuertemente tres herramientas clave para el desarrollo de IoT.
+* **[Web de Goto IoT](https://www.gotoiot.com/)**: Donde se van a publicar los artículos y proyectos. 
+* **[Github de Goto IoT](https://github.com/gotoiot)**: Donde se van a hostear todos los proyectos para que se puedan descargar y utilizar. 
+* **[Wiki de Goto IoT](https://github.com/gotoiot/documentation/wiki)**: El propósito de la Wiki es complementar la información del README de cada proyecto y brindar un contexto general para utilizar herramientas, programas, plantillas de código, y más.
+* **[Twitter de Goto IoT](https://twitter.com/gotoiot)**: Donde los miembros del grupo podrán realizar consultas técnicas, ayudar a solucionar problemas y compartir novedades.
+* **[Foro de Goto IoT](https://groups.google.com/g/gotoiot)**: Donde se publicarán novedades tales como los nuevos proyectos y artículos  disponibles, así como también temas relacionados con la materia.
 
-* **Visual Studio Code**: Es probablemente el IDE más utilizado en el mundo, y mediante sus extensiones puede utilizarse para diversos propósitos de manera simple e intuitiva, asi como también aprovechando todas las capacidades que posee, tales como la edición de texto, debug, entre otros. Realizar la instalación desde [este link](https://code.visualstudio.com/download).
-* **Ecosistema Docker**: El ecosistema Docker permite desplegar aplicaciones en containers de igual manera en los distintos sistemas operativos, por lo que facilita enormemente el desarrollo y despliegue de aplicaciones productivas. Por esa razón se recomienda instalar Docker desde [este link](https://docs.docker.com/get-docker/) y Docker Compose desde [este link](https://docs.docker.com/compose/install/). En caso de instalarlo sobre Raspbberry Pi OS realizar la instalación de ambas herramientas desde [este link](https://devdojo.com/bobbyiliev/how-to-install-docker-and-docker-compose-on-raspberry-pi). 
-* **PlatformIO**: PlatformIO es una herramienta muy poderosa para el desarrollo de sistemas embebidos. Permite la compilacion para multiples entornos, placas, framerworks y demás a través de una interfaz simple y unificada. También maneja automáticamente la instalación de librerías dentro de cada aplicación y permite el flasheo del programa, el monitoreo de puerto serie, debug, profiling, testing, entre muchas otras funciones. Además viene disponible como una extensión de Visual Studio Code. Seguir [nuestra guía paso a paso](https://www.gotoiot.com/pages/articles/platformio_vscode_installation/) para configurar PlatformIO dentro de Visual Studio Code. 
-
-Si bien no es restrictivo, el uso de un sistema Linux para desarrollo es siempre conveniente. Cualquier versión es válida, aunque las basadas en Debian son las más convenientes (Ubuntu, Mint, Debian).
-
+Así mismo, creemos conveniente leer la [sección de Herramientas](https://github.com/gotoiot/doc/wiki/Herramientas) de la Wiki para entender los programas y herramientas que utilizamos y cómo configurarlos, ya que a lo largo de todos los proyectos se mantienen los mismos conceptos a la hora de llevarlos a cabo.
 
 
 
