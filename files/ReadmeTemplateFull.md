@@ -1,5 +1,4 @@
-<a href="https://www.gotoiot.com/"><img src="doc/gotoiot-logo.png" alt="Logo" width="60" height="60">
-</a>
+<a href="https://www.gotoiot.com/"><img src="doc/gotoiot-logo.png" alt="Logo" width="45" height="45"></a>
 
 # Título del Proyecto
 
@@ -123,7 +122,7 @@ Si te gustó este proyecto y quisieras apoyarlo, cualquiera de estas acciones es
 * [Seguirnos en twitter](https://github.com/gotoiot/doc/wiki) y dejar algún comentario o like.
 * Compartir este proyecto con otras personas.
 
-## Autores ✏
+## Autores 👥
 
 Las colaboraciones principales fueron realizadas por:
 
@@ -138,6 +137,8 @@ Este proyecto está bajo Licencia ([MIT](https://choosealicense.com/licenses/mit
 ---
 
 <p align="center">
+    <b>Copyright © Goto IoT - 2021<b>
+    <br>
     <a href="https://www.gotoiot.com/">
         <b>Website</b>
     </a>
@@ -161,6 +162,4 @@ Este proyecto está bajo Licencia ([MIT](https://choosealicense.com/licenses/mit
      <a href="https://github.com/gotoiot/doc/wiki">
         <b>Wiki</b>
     </a>
-    <br>
-    <b>Copyright © Goto IoT - 2021<b>
 </p>
