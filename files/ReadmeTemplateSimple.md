@@ -91,26 +91,4 @@ Este proyecto está bajo Licencia ([MIT](https://choosealicense.com/licenses/mit
 
 ---
 
-<p align="center">
-    <b>Copyright © Goto IoT - 2021<b>
-    <br>
-    <a href="https://www.gotoiot.com/">
-        <b>Website</b>
-    </a>
-     - 
-     <a href="https://groups.google.com/g/gotoiot">
-        <b>Comunidad</b>
-    </a>
-    - 
-     <a href="https://www.github.com/gotoiot">
-        <b>Github</b>
-    </a>
-    - 
-     <a href="https://www.twitter.com/gotoiot">
-        <b>Twitter</b>
-    </a>
-    - 
-     <a href="https://github.com/gotoiot/doc/wiki">
-        <b>Wiki</b>
-    </a>
-</p>
+**Copyright © Goto IoT 2021** ⌨️ [**Website**](https://www.gotoiot.com) ⌨️ [**Group**](https://groups.google.com/g/gotoiot) ⌨️ [**Github**](https://www.github.com/gotoiot) ⌨️ [**Twitter**](https://www.twitter.com/gotoiot) ⌨️ [**Wiki**](https://github.com/gotoiot/doc/wiki)
