@@ -2,11 +2,9 @@
     <img src="doc/gotoiot-logo.png" alt="logo" title="Goto IoT" align="right" width="60" height="60" />
 </a>
 Título del Proyecto
-===
+===================
 
-# Título del Proyecto
-
-Si te gusta el proyecto no dudes de apoyarlo con una ⭐ en Github!
+Nos ayudarías mucho apoyando a este proyecto con una ⭐ en Github!
 
 Este proyecto es ### y consta de ###.
 
