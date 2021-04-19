@@ -1,5 +1,4 @@
-<a href="https://www.gotoiot.com/">
-    <img src="doc/gotoiot-logo.png" alt="Logo" width="60" height="60">
+<a href="https://www.gotoiot.com/"><img src="doc/gotoiot-logo.png" alt="Logo" width="60" height="60">
 </a>
 
 # Título del Proyecto
@@ -124,7 +123,7 @@ Si te gustó este proyecto y quisieras apoyarlo, cualquiera de estas acciones es
 * [Seguirnos en twitter](https://github.com/gotoiot/doc/wiki) y dejar algún comentario o like.
 * Compartir este proyecto con otras personas.
 
-## Autores ©
+## Autores ✏
 
 Las colaboraciones principales fueron realizadas por:
 
@@ -134,9 +133,34 @@ También podés mirar todas las personas que han participado en la [lista comple
 
 ## Licencia 📄
 
-Este proyecto está bajo Licencia ([MIT](https://choosealicense.com/licenses/mit/)). Podés ver el archivo [LICENSE.md](LICENSE.md) para detalles.
+Este proyecto está bajo Licencia ([MIT](https://choosealicense.com/licenses/mit/)). Podés ver el archivo [LICENSE.md](LICENSE.md) para más detalles sobre el uso de este material.
 
 ---
 
-**Copyright © Goto IoT 2021** ⌨️ [**Website**](https://www.gotoiot.com) ⌨️ [**Group**](https://groups.google.com/g/gotoiot) ⌨️ [**Github**](https://www.github.com/gotoiot) ⌨️ [**Twitter**](https://www.twitter.com/gotoiot) ⌨️ [**Wiki**](https://github.com/gotoiot/doc/wiki)
-
+<p align="center">
+    <a href="https://www.gotoiot.com/">
+        <b>Website</b>
+    </a>
+     - 
+     <a href="https://groups.google.com/g/gotoiot">
+        <b>Comunidad</b>
+    </a>
+     - 
+     <a href="https://www.gotoiot.com/">
+        <b>Website</b>
+    </a>
+    - 
+     <a href="https://www.github.com/gotoiot">
+        <b>Github</b>
+    </a>
+    - 
+     <a href="https://www.twitter.com/gotoiot">
+        <b>Twitter</b>
+    </a>
+    - 
+     <a href="https://github.com/gotoiot/doc/wiki">
+        <b>Wiki</b>
+    </a>
+    <br>
+    <b>Copyright © Goto IoT - 2021<b>
+</p>
