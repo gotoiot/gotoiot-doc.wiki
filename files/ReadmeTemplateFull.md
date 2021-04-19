@@ -1,6 +1,8 @@
-<a href="https://www.gotoiot.com/"><img src="doc/gotoiot-logo.png" alt="Logo" width="45" height="45"></a>
-
-# Título del Proyecto
+<a href="https://www.gotoiot.com/">
+    <img src="doc/gotoiot-logo.png" alt="logo" title="Goto IoT" align="right" width="60" height="60" />
+</a>
+Título del Proyecto
+===
 
 Nos ayudarías mucho apoyando a este proyecto con una ⭐ en Github!
 
@@ -147,10 +149,6 @@ Este proyecto está bajo Licencia ([MIT](https://choosealicense.com/licenses/mit
         <b>Comunidad</b>
     </a>
      - 
-     <a href="https://www.gotoiot.com/">
-        <b>Website</b>
-    </a>
-    - 
      <a href="https://www.github.com/gotoiot">
         <b>Github</b>
     </a>
