@@ -5,7 +5,7 @@
 Título del Proyecto
 ===================
 
-Nos ayudarías mucho apoyando a este proyecto con una ⭐ en Github!
+*Ayudaría mucho si apoyaras este proyecto con una ⭐ en Github!*
 
 Este proyecto es ### y consta de ###.
 
