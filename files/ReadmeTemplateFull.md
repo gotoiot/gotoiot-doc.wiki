@@ -104,7 +104,7 @@ En esta sección podés ver las tecnologías más importantes utilizadas.
 
 ## Contribuir 🖇️
 
-Si estás interesado en el proyecto y te gustaría sumar fuerza para que siga creciendo, podés leer el archivo [CONTRIBUTING.md](https://gist.github.com/###/xxxxxx) que se encuentra en nuestra Wiki. Ahí está bien explicado nuestro código de conducta y el proceso para que puedas enviarnos pull requests.
+Si estás interesado en el proyecto y te gustaría sumar fuerzas para que siga creciendo y mejorando, podés abrir un hilo de discusión para charlar tus propuestas en [este link](https://github.com/gotoiot/app-fullstack-base/issues/new). Así mismo podés leer el [código de conducta](https://gist.github.com/###/xxx) de nuestra Wiki donde están bien explicados los pasos para que puedas enviarnos pull requests.
 
 ## Sobre Goto IoT 📖
 
