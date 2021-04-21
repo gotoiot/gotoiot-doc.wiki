@@ -1,1 +1,1 @@
-*Licence CC BY-SA 2021* - **Goto IoT** - ([Website](https://www.gotoiot.com) | [Github](https://www.github.com/gotoiot) | [Twitter](https://www.twitter.com/gotoiot) | [Forum](https://groups.google.com/g/gotoiot))
+**Copyright © Goto IoT 2021** ⌨️ [**Website**](https://www.gotoiot.com) ⌨️ [**Group**](https://groups.google.com/g/gotoiot) ⌨️ [**Github**](https://www.github.com/gotoiot) ⌨️ [**Twitter**](https://www.twitter.com/gotoiot) ⌨️ [**Wiki**](https://github.com/gotoiot/doc/wiki)
