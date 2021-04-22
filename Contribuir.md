@@ -12,9 +12,13 @@ Te agradecemos mucho que estés interesado en contribuir a los proyectos de Goto
 
 En **Goto IoT** buscamos crear una comunidad abierta que utilice y mejore el material para beneficiarnos entre todos los miembros. También ser un terreno fértil donde se pueda aprender, debatir ideas, proponer cambios y más; sobre todo dando espacio de participar a todas las personas interesadas.
 
-El objetivo de este documento es brindarte una guía con todos los pasos para dar tus **primeras contribuciones** desarrollando software. Esta guía puede ser válida para cualquier proyecto dentro y fuera de Goto IoT. Si tenés alguna duda podés consultar en la [Comunidad de Goto IoT](https://groups.google.com/g/gotoiot) que con gusto vamos a ayudarte.
+El objetivo de este documento es brindarte una guía con todos los pasos para dar tus **primeras contribuciones** desarrollando software. Esta guía puede ser válida para cualquier proyecto dentro y fuera de Goto IoT. 
 
 > Esta guía está inspirada en el repositorio [First Contributions](https://github.com/firstcontributions/first-contributions) donde hay guías para contribuir en decenas de idiomas y para múltiples escenarios.
+
+## Enviar tus contribuciones
+
+En esta sección vas a ver todos los pasos que necesitas realizar para enviarnos tus colaboraciones a los proyectos. Si tenés alguna duda podés consultar en la [Comunidad de Goto IoT](https://groups.google.com/g/gotoiot) que con gusto vamos a ayudarte.
 
 <details><summary><b>1. Forkear el repositorio</b></summary><br>
 
