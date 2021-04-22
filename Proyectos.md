@@ -11,12 +11,12 @@ Acá vas a encontrar toda la información relacionada a los proyectos dentro de 
 
 Los proyectos dentro de [Goto IoT](https://github.com/gotoiot) pueden ser de diferentes tipos:
 
-* **Proyectos Web**: Empiezan con el prefijo `web`. Son generalmente una Single Web Application que provee una interfaz para comunicarse con algún servidor remoto a través de algún protocolo en particular para realizar alguna tarea específica. En otros casos actúan como una terminal para enviar y recibir mensajes.
-* **Servicios**: Empiezan con el prefijo `service`. Son generalmente código en algún lenguaje específico que se encarga de realizar una tarea en particular. 
-* **Herramientas**: Empiezan con el prefijo `tools`. Mayormente es código que se encarga de realizar alguna tarea específica que es útil para el desarrollo, tal como un parser, un generador, o similares.
-* **Aplicaciones**: Empiezan con el prefijo `app`. Las aplicaciones dentro de Goto IoT son consideradas aplicaciones que corren sobre el ecosistema Docker. Generalmente tienen código y configuraciones propias aunque importan otros proyectos como submodulos de git.
-* **Proyectos Embebidos**: Empiezan con el prefijo `embed`. Son proyectos dedicados exclusivamente al desarrollo de sistemas embebidos orientados a IoT.
-* **Connections**: Empiezan con el prefijo `connection`. Son plataformas integrales que proveen un ecosistema para integrar distintos protocolos de comunicación a una aplicación sobre el ecosistema Docker.
+* **`Proyectos Web`**: Empiezan con el prefijo `web`. Son generalmente una Single Web Application que provee una interfaz para comunicarse con algún servidor remoto a través de algún protocolo en particular para realizar alguna tarea específica. En otros casos actúan como una terminal para enviar y recibir mensajes.
+* **`Servicios`**: Empiezan con el prefijo `service`. Son generalmente código en algún lenguaje específico que se encarga de realizar una tarea en particular. 
+* **`Herramientas`**: Empiezan con el prefijo `tools`. Mayormente es código que se encarga de realizar alguna tarea específica que es útil para el desarrollo, tal como un parser, un generador, o similares.
+* **`Aplicaciones`**: Empiezan con el prefijo `app`. Las aplicaciones dentro de Goto IoT son consideradas aplicaciones que corren sobre el ecosistema Docker. Generalmente tienen código y configuraciones propias aunque importan otros proyectos como submodulos de git.
+* **`Proyectos Embebidos`**: Empiezan con el prefijo `embed`. Son proyectos dedicados exclusivamente al desarrollo de sistemas embebidos orientados a IoT.
+* **`Connections`**: Empiezan con el prefijo `connection`. Son plataformas integrales que proveen un ecosistema para integrar distintos protocolos de comunicación a una aplicación sobre el ecosistema Docker.
 
 ## Proyectos disponibles
 
