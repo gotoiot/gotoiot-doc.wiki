@@ -1,30 +1,29 @@
-# Bienvenido a la Wiki central de Goto IoT
+<a href="https://www.gotoiot.com/">
+    <img src="doc/gotoiot-logo.png" alt="logo" title="Goto IoT" align="right" width="60" height="60" />
+</a>
 
-## Acerca de
+La Wiki de Goto IoT
+===================
 
-El proyecto [Goto IoT](https://www.gotoiot.com) surge de haber recopilado material informativo relacionado con Internet de las Cosas, Sistemas Embebidos y distintas tecnologías a lo largo de los años. A partir del conocimiento y la información recolectada, se decidió crear una plataforma de educación que brinde tanto material teórico como práctico sobre los temas relacionados. 
+Esta Wiki es un complemento para la documentación de desarrollo de los proyectos dentro de nuestra [organización de Github](https://github.com/gotoiot).
 
-En la [sección artículos](https://www.gotoiot.com/pages/articles) de nuestra web se encuentra el material teórico disponible, mientras que en la [sección proyectos](https://www.gotoiot.com/pages/projects) una presentación categorizada de los proyectos disponibles. 
+Si bien cada uno de nuestros proyectos está bien documentado, acá vas a encontrar información adicional sobre cómo están armados los proyectos, cómo colaborar o contribuir, las herramientas que utilizamos, guías de estilo, templates y mucho más.
 
-Respecto a la documentación de los proyectos se encuentra totalmente en Github con el propósito de centralizar en un único lugar toda la información. En el README de cada proyecto publicado en nuestra [organización de Github](https://github.com/gotoiot) se encuentra toda la información disponible de contexto, dependencias y poner en marcha cada aplicación, mientras que en esta Wiki se tiene la información organizada con el propósito de facilitar la comprensión y navegabilidad a través de la documentación.
+Mirá el menú lateral 👉 para navegar por la documentación.
 
-El material estará siempre disponible, será de libre acceso y sin solicitud de suscripción.
+## Sobre Goto IoT 📖
 
-Para realizar comentarios, fomentar la participación y apoyarnos entre los miembros de la comunidad, creamos un foro de libre acceso y participación. **No se envía spam.**
+Goto IoT es una plataforma que publica material y proyectos de código abierto bien documentados junto a una comunidad libre que colabora y promueve el conocimiento sobre IoT entre sus miembros. 
 
-## Información contextual
+Si te interesan los temas no dudes en sumarte a [nuestra comunidad](https://groups.google.com/g/gotoiot) para enterarte de las novedades y participar así como también [seguirnos en Twitter](https://twitter.com/gotoiot).
 
-Estos son los links y descripciones de Goto IoT que pueden resultar de utilidad:
+Acá podés ver los links más importantes de Goto IoT:
 
-* **[Web de Goto IoT](https://www.gotoiot.com/)**: Donde se van a publicar los artículos y proyectos. 
-* **[Github de Goto IoT](https://github.com/gotoiot)**: Donde se van a hostear todos los proyectos para que se puedan descargar y utilizar. 
-* **[Wiki de Goto IoT](https://github.com/gotoiot/documentation/wiki)**: El propósito de la Wiki es complementar la información del README de cada proyecto y brindar un contexto general para utilizar herramientas, programas, plantillas de código, y más.
-* **[Twitter de Goto IoT](https://twitter.com/gotoiot)**: Donde los miembros del grupo podrán realizar consultas técnicas, ayudar a solucionar problemas y compartir novedades.
-* **[Foro de Goto IoT](https://groups.google.com/g/gotoiot)**: Donde se publicarán novedades tales como los nuevos proyectos y artículos  disponibles, así como también temas relacionados con la materia.
-
-Así mismo, creemos conveniente leer la [sección de Herramientas](https://github.com/gotoiot/doc/wiki/Herramientas) de la Wiki para entender los programas y herramientas que utilizamos y cómo configurarlos, ya que a lo largo de todos los proyectos se mantienen los mismos conceptos a la hora de llevarlos a cabo.
-
-
+* **[Sitio web](https://www.gotoiot.com/):** Donde se publican los artículos y proyectos sobre IoT. 
+* **[Github de Goto IoT:](https://github.com/gotoiot)** Donde están alojados los proyectos para descargar y utilizar. 
+* **[Comunidad de Goto IoT:](https://groups.google.com/g/gotoiot)** Donde los miembros de la comunidad intercambian información e ideas, realizan consultas, solucionan problemas y comparten novedades.
+* **[Twitter de Goto IoT:](https://twitter.com/gotoiot)** Donde se publican las novedades del sitio y temas relacionados con IoT.
+* **[Wiki de Goto IoT:](https://github.com/gotoiot/doc/wiki)** Donde hay información de desarrollo complementaria para ampliar el contexto.
 
 
 

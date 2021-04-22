@@ -1,39 +1,46 @@
-# Proyectos
+<a href="https://www.gotoiot.com/">
+    <img src="doc/gotoiot-logo.png" alt="logo" title="Goto IoT" align="right" width="60" height="60" />
+</a>
+
+Proyectos en Goto IoT
+=====================
+
+Acá vas a encontrar toda la información relacionada a los proyectos dentro de nuestra organización de Github, su clasificación, proyectos disponibles y más.
 
 ## Clasificación
 
 Los proyectos dentro de [Goto IoT](https://github.com/gotoiot) pueden ser de diferentes tipos:
 
 * **Proyectos Web**: Empiezan con el prefijo `web`. Son generalmente una Single Web Application que provee una interfaz para comunicarse con algún servidor remoto a través de algún protocolo en particular para realizar alguna tarea específica. En otros casos actúan como una terminal para enviar y recibir mensajes.
-* **Proyectos Embebidos**: Empiezan con el prefijo `embedded`. Son generalmente una firmware que se encarga de comunicarse con algún cliente o servidor remoto a través de un procotolo en particular para realizar alguna tarea específica.
 * **Servicios**: Empiezan con el prefijo `service`. Son generalmente código en algún lenguaje específico que se encarga de realizar una tarea en particular. 
 * **Herramientas**: Empiezan con el prefijo `tools`. Mayormente es código que se encarga de realizar alguna tarea específica que es útil para el desarrollo, tal como un parser, un generador, o similares.
-* **Aplicaciones**: Empiezan con el prefijo `application`. Son generalmente un proyecto que importan otros proyectos (tales como Web o Embebidos) como submodulos de git. Además, en muchos casos utilizan Docker o Docker Compose para ser desplegados.
+* **Aplicaciones**: Empiezan con el prefijo `app`. Las aplicaciones dentro de Goto IoT son consideradas aplicaciones que corren sobre el ecosistema Docker. Generalmente tienen código y configuraciones propias aunque importan otros proyectos como submodulos de git.
+* **Proyectos Embebidos**: Empiezan con el prefijo `embed`. Son proyectos dedicados exclusivamente al desarrollo de sistemas embebidos orientados a IoT.
+* **Connections**: Empiezan con el prefijo `connection`. Son plataformas integrales que proveen un ecosistema para integrar distintos protocolos de comunicación a una aplicación sobre el ecosistema Docker.
 
 ## Proyectos disponibles
 
-En esta sección se encuentran todos los proyectos disponibles de Goto IoT, que generalmente mantiene una correlación con la [sección proyectos](https://www.gotoiot.com/pages/projects) de nuestra web. En los casos donde es posible se los cataloga según una categoría, y en caso contrario como otros.
+En esta sección podés encontrar los proyectos disponibles hasta el momento.
 
-### Aplicaciones IoT
+### Plataformas IoT
 
-* [Application MQTT](https://github.com/gotoiot/application-mqtt): Aplicacion integral IoT sobre MQTT que se compone de un broker, un cliente web y un cliente embebido, y utiliza Docker Compose.
-* [Application BLE](https://github.com/gotoiot): Aplicacion integral IoT sobre BLE (**Próximamente disponible**).
-* [Application WoT](https://github.com/gotoiot): Aplicacion integral IoT sobre WoT (**Próximamente disponible**).
-
-### Proyectos Web
-
-* [Web MQTT Client](https://github.com/gotoiot/web-mqtt-client): Single Page Application de cliente web MQTT.
-* [Web BLE Terminal](https://github.com/gotoiot): Single Page Application de terminal web BLE (**Próximamente disponible**).
-* [Web WoT Terminal](https://github.com/gotoiot): Single Page Application de terminal web WoT (**Próximamente disponible**).
+* [Connection MQTT](https://github.com/gotoiot/application-mqtt): Plataforma integral para IoT basada en el protocolo MQTT.
+* [Application BLE](https://github.com/gotoiot): Plataforma integral para IoT basada en el protocolo BLE (**Próximamente disponible**).
+* [Application WoT](https://github.com/gotoiot): Plataforma integral para IoT basada en el protocolo Web of Things (**Próximamente disponible**).
 
 ### Proyectos Embebidos
 
-* [Embedded MQTT Client](https://github.com/gotoiot/embedded-mqtt-cliente): Firmware basado en Arduino para comunicación con un broker remoto utilizando PlatformIO.
-* [Embedded BLE Broadcaster](https://github.com/gotoiot): Firmware de envío de tramas BLE (**Próximamente disponible**).
-* [Embedded WoT Server](https://github.com/gotoiot): Firmware de servidor WoT basado en Arduino (**Próximamente disponible**).
+* [Embedded MQTT Client](https://github.com/gotoiot/embed-iot-core): Plataforma embebida con multiples aplicaciones IoT.
 
-### Servicios
+### Proyectos Web
 
+* [Web MQTT Client](https://github.com/gotoiot/web-mqtt-client): Web App para conexión a broker MQTT sobre WebSockets.
+* [Web Beacons Terminal](https://github.com/gotoiot): Web App para visualizar lecturas de Beacons BLE (**Próximamente disponible**).
+* [Web of Things Terminal](https://github.com/gotoiot): Web App para interactuar con dispositivos Web of Things (**Próximamente disponible**).
+
+### Microservicios
+
+* [Service MQTT Broker](https://github.com/gotoiot/service-mqtt-broker): Mosquitto MQTT broker con diferentes configuraciones.
 * [Service BLE Beacons](https://github.com/gotoiot): Servicio que se encarga de leer las tramas de diferentes tipos de beacons y las reporta mediante HTTP. Soporta diversas configuraciones (**Próximamente disponible**).
 
 
