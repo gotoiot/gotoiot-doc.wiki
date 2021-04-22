@@ -8,7 +8,7 @@ Contribuir en Goto IoT
 
 Te agradecemos mucho que estés interesado en contribuir a los proyectos de Goto IoT. 
 
-> ***"Individualmente, somos una gota. Juntos, somos un océano". - Ryunosuke Satoro***
+> ***"Individualmente, somos una gota. Juntos, somos un océano" - Ryunosuke Satoro***
 
 En **Goto IoT** buscamos crear una comunidad abierta que utilice y mejore el material para beneficiarnos entre todos los miembros. También ser un terreno fértil donde se pueda aprender, debatir ideas, proponer cambios y más; sobre todo dando espacio de participar a todas las personas interesadas.
 
@@ -56,7 +56,7 @@ Luego agregá los cambios y confirmalos con `git commit -m Add <NAME> to Contrib
 
 <details><summary><b>5. Subir los cambios a tu repo en Github</b></summary><br>
 
-Con los pasos anteriores ya estás listo para subir tus cambios a tu cuenta de Github. Ejecutá el siguiente comando para subir el branch creado (en este caso `add-new-feature`) al repositorio.
+Con los pasos anteriores ya está todo listo para subir los cambios a tu cuenta de Github. Ejecutá el siguiente comando para subir el branch creado (en este caso `add-new-feature`) al repositorio.
 
 ```
 git push origin add-new-feature
@@ -100,7 +100,11 @@ Vas a poder ver que en el repo de Goto IoT al que enviaste los cambios aparece t
 
 ## Felicitaciones
 
-¡Excelente, tu pull request se encuentra creado! Realmente apreciamos tu voluntad y esfuerzo en sumar un granito de arena a Goto IoT. Vamos a intentar revisar los cambios lo más pronto posible. A partir de ahora podrías realizar cualquier de estas acciones.
+¡Excelente, tu pull request se encuentra creado! 🎉
+
+Realmente apreciamos tu voluntad y esfuerzo en sumar un granito de arena a Goto IoT. Vamos a intentar revisar los cambios lo más pronto posible. 
+
+A partir de ahora podrías realizar cualquier de estas acciones.
 
 * Compartir tu contribución a través de [nuestra comunidad abierta](https://groups.google.com/g/gotoiot) para que los demás miembros se enteren de tus cambios.
 * Compartir este trabajo en tus redes sociales.
@@ -108,4 +112,4 @@ Vas a poder ver que en el repo de Goto IoT al que enviaste los cambios aparece t
 
 Con estas colaboraciones no solo aportamos a una comunidad sino también al desarrollo personal, ya que este tipo de tareas son `el pan de todos los días` a la hora de trabajar con proyectos de código abierto.
 
-Sigamos adelante! Muchas gracias.
+Muchas gracias, sigamos adelante! 🚀
