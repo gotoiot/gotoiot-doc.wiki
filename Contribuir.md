@@ -52,7 +52,7 @@ Luego trabajá sobre el código realizando las modificaciones necesarias y commi
 
 <details><summary><b>4. Agregarse a la lista de colaboradores</b></summary><br>
 
-Cuando ya tengas el código listo abrí el archivo `Contributors.md` del proyecto y agregá tu nombre a la lista de colaboradores (no olvides poner el link a tu usuario de Github).
+Cuando ya tengas el código listo abrí el archivo `Contributors.md` del proyecto y agregá tu nombre al final de la lista de colaboradores (no olvides poner el link a tu usuario de Github).
 
 Luego agregá los cambios y confirmalos con `git commit -m Add <NAME> to Contributors list` (agrega tu nombre en el comando).
 
